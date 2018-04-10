@@ -1,9 +1,9 @@
 
 # ROS安装
-  ROS版本有Kinetic,Lunar,Indigo等版本，由于turtlebot是基于indigo版本开发，因此建议安装indigo版本。
-  所有发行版的地址：http://wiki.ros.org/Distributions
-  Indigo版本下载地址：http://wiki.ros.org/indigo/Installation
-  可以直接安装turtleBot，其中应该也包含了Indigo： http://wiki.ros.org/turtlebot/Tutorials/indigo/Turtlebot%20Installation  
+ *  ROS版本有Kinetic,Lunar,Indigo等版本，由于turtlebot是基于indigo版本开发，因此建议安装indigo版本。
+*   所有发行版的地址：http://wiki.ros.org/Distributions
+*   Indigo版本下载地址：http://wiki.ros.org/indigo/Installation
+*   可以直接安装turtleBot，其中应该也包含了Indigo： http://wiki.ros.org/turtlebot/Tutorials/indigo/Turtlebot%20Installation  
 
 #下一步工作计划
 * 尽快搭建完测试平台，连接kinect硬件，获得RGBD数据
