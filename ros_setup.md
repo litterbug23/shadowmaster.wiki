@@ -16,8 +16,8 @@
 * 测试navigation的功能，在仿真平台测试navigation
   
 # 疑问
-  turtleBot与Indigo发行版之间的关系，是否是Indigo发行版已经包含了turtleBot所有包和功能？
-  turtleBot是否只能基于turtlebot的硬件来工程，还是可以驱动我们自己搭建的硬件平台（自己搭建底座+摄像头+网络+数据连接）？
+*   turtleBot与Indigo发行版之间的关系，是否是Indigo发行版已经包含了turtleBot所有包和功能？
+*   turtleBot是否只能基于turtlebot的硬件来工程，还是可以驱动我们自己搭建的硬件平台（自己搭建底座+摄像头+网络+数据连接）？
   
   
   
