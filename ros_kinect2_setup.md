@@ -10,3 +10,4 @@
 * Kinect2.0驱动 https://github.com/OpenKinect/libfreenect2/blob/master/README.md#linux
 * 安装中文资料1 https://blog.csdn.net/lvxobrkszd/article/details/75142503
 * 安装中文资料2 https://blog.csdn.net/zizi7/article/details/53190168
+* 安装中文资料3 https://www.ncnynl.com/archives/201703/1439.html
