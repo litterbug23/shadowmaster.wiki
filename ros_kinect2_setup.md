@@ -26,6 +26,39 @@ Bus 002 Device 007: ID 1d27:0601 ASUS
 ```
 
  详细问题资料：https://blog.csdn.net/billbliss/article/details/56489674
+ 
+ 今天将usb接口修改3.0接口后，使用lsusb命令可以找到Kinect设备。 运行libfreenect的测试工具，提示信息如下：
+```bash
+turtlebot@ubuntu:~/libfreenect2/build$ ./bin/Protonect 
+Version: 0.2.0
+Environment variables: LOGFILE=<protonect.log>
+Usage: ./bin/Protonect [-gpu=<id>] [gl | cl | clkde | cuda | cudakde | cpu] [<device serial>]
+        [-noviewer] [-norgb | -nodepth] [-help] [-version]
+        [-frames <number of frames to process>]
+To pause and unpause: pkill -USR1 Protonect
+[Info] [Freenect2Impl] enumerating devices...
+[Info] [Freenect2Impl] 9 usb devices connected
+[Info] [Freenect2Impl] found valid Kinect v2 @4:2 with serial 500669242742
+[Info] [Freenect2Impl] found 1 devices
+[Error] [OpenGLDepthPacketProcessorImpl] GLFW error 65543 GLX: Failed to create context: GLXBadFBConfig
+[Error] [OpenGLDepthPacketProcessor] Failed to create opengl window.
+```
+  其他人也遇到相似问题：https://github.com/OpenKinect/libfreenect2/issues/350
+  输出信息 found valid Kinect v2 @4:2 with serial 500669242742 说明已经可以找到Kinect设备。glfw问题，应该是显卡驱动问题，GLX应该需要OpenGL3.0版本以上驱动。
+  目前驱动版本是:
+```bash
+turtlebot@ubuntu:~$ glxinfo | grep version
+server glx version string: 1.4
+client glx version string: 1.4
+GLX version: 1.4
+OpenGL version string: 2.1 Mesa 10.3.2
+OpenGL shading language version string: 1.20
+turtlebot@ubuntu:~$ 
+```
+ 更新驱动的相关信息：
+ https://askubuntu.com/questions/501560/how-to-update-opengl-driver-on-ubuntu-14-04-lts/
+ https://blog.csdn.net/l297969586/article/details/53534807 
+
 
 #参考资料
 * Kinect2.0驱动 https://github.com/OpenKinect/libfreenect2/blob/master/README.md#linux
